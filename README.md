@@ -6,16 +6,16 @@
 
 ## 🦀 Featured Rust work
 
-**Webhook Delivery Platform** *(private, happy to walk through it)*
+**Webhook Delivery Platform** *(private, happy to walk through it)*\
 Multi-tenant webhook service: Axum, Tokio, SQLx, PostgreSQL, Redis, OpenTelemetry.
 - At-least-once queue on `FOR UPDATE SKIP LOCKED`, circuit breakers, tenant-fair scheduling
 - 27× worker drain throughput after profiling (14 → 390 deliveries/s, local benchmark)
 - SSRF protection, row-level security, property and chaos tests
 
-**ReceivableOS** *(private)*
+**ReceivableOS** *(private)*\
 Invoice financing on Tempo (EVM): Rust API, chain indexer and keeper, plus Solidity contracts deployed to testnet.
 
-**[Sigvoraa](https://github.com/pratik07092002/Sigvoraa)**
+**[Sigvoraa](https://github.com/pratik07092002/Sigvoraa)**\
 Security layer for Solana: Rust threat-detection service, transaction simulation, Anchor on-chain registry and a browser extension.
 
 **More public Rust**
@@ -24,6 +24,6 @@ Security layer for Solana: Rust threat-detection service, transaction simulation
 
 ## 🛠 Toolbox
 
-**Rust:** Tokio · Axum · Actix-web · SQLx · Serde · Alloy · Anchor · proptest
-**Data & Ops:** PostgreSQL · Redis · Docker · GitHub Actions · AWS · Prometheus · Grafana
+**Rust:** Tokio · Axum · Actix-web · SQLx · Serde · Alloy · Anchor · proptest\
+**Data & Ops:** PostgreSQL · Redis · Docker · GitHub Actions · AWS · Prometheus · Grafana\
 **Also:** TypeScript · Node.js · Python · Kotlin · Flutter · Go
